@@ -1,6 +1,7 @@
 <div align="center">
 
-# Rafael Alves
+<img width="100%" alt="Rafael Alves — Backend & Distributed Systems" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:06B6D4&height=200&section=header&text=Rafael%20Alves&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Distributed%20Systems%20%7C%20AI&descAlignY=62&descSize=18"/>
+
 
 **Software Engineering Student · Backend & Distributed Systems**
 
@@ -8,7 +9,11 @@ Construindo sistemas com foco em arquitetura, desempenho, segurança e qualidade
 
 Curitiba, Brasil · PUCPR
 
-[**Portfólio**](https://rafael-alves-projetos.rafaodevclub.chatgpt.site) · [**LinkedIn**](https://www.linkedin.com/in/rafael-alves-software-architecture) · [**Repositórios**](https://github.com/rafael-mindahead?tab=repositories)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rafael-alves-projetos.rafaodevclub.chatgpt.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-alves-software-architecture)
+[![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rafael-mindahead?tab=repositories)
+
+![Profile views](https://komarev.com/ghpvc/?username=rafael-mindahead&label=Profile%20views&color=2563eb&style=flat-square)
 
 </div>
 
@@ -54,15 +59,78 @@ Atualmente estou ampliando meus conhecimentos em Machine Learning e engenharia d
 
 ## Tecnologias e ferramentas
 
-| Área | Tecnologias exploradas |
-| :--- | :--- |
-| Backend | Java · Spring Boot · TypeScript · Node.js · Bun · Express · Python · FastAPI · PHP · Laravel |
-| Sistemas e performance | Go · Rust · C++ · ESP32 · FreeRTOS |
-| Dados | PostgreSQL · MySQL · SQLite · Redis · SQL |
-| Infraestrutura e qualidade | Docker · Docker Compose · Git · GitHub Actions · Nginx · pytest · JUnit · k6 · Playwright |
-| Web e mobile | React · JavaScript · HTML/CSS · React Native · Swift/iOS |
+### Backend & linguagens
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-181717?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-FBF0DF?style=for-the-badge&logo=bun&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Express](https://img.shields.io/badge/Express-353535?style=for-the-badge&logo=express&logoColor=white)
+
+</div>
+
+### Dados & infraestrutura
+
+<div align="center">
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+### Performance, testes & IoT
+
+<div align="center">
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E7D32?style=for-the-badge&logo=freertos&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+
+</div>
+
+### Web & mobile
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+
+</div>
 
 ## O que estou estudando agora
+
+<div align="center">
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Grafos e recomendações](https://img.shields.io/badge/Grafos%20e%20recomenda%C3%A7%C3%B5es-3477C1?style=for-the-badge)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-2563EB?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
 
 - **Sistemas distribuídos:** concorrência, mensageria, consistência, tolerância a falhas e arquiteturas orientadas a eventos.
 - **Engenharia de performance:** Rust e Go, testes de carga, latência, throughput e observabilidade.
@@ -70,9 +138,34 @@ Atualmente estou ampliando meus conhecimentos em Machine Learning e engenharia d
 - **Arquitetura de dados:** modelagem relacional, grafos, comportamento de usuários e recomendações de produtos.
 - **DevOps e DevSecOps:** CI/CD, segurança de APIs, gestão de riscos e infraestrutura.
 
+## GitHub Analytics
+
+<div align="center">
+
+<img height="175" alt="Estatísticas do GitHub: commits, PRs, issues e estrelas" src="https://github-readme-stats.vercel.app/api?username=rafael-mindahead&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"/>
+<img height="175" alt="Linguagens mais utilizadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafael-mindahead&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="72%" alt="Sequência e total de contribuições no GitHub" src="https://streak-stats.demolab.com/?user=rafael-mindahead&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="100%" alt="Gráfico de atividade de contribuições recentes" src="https://github-readme-activity-graph.vercel.app/graph?username=rafael-mindahead&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+<sub>Os cartões são gerados por serviços externos com dados do GitHub. O gráfico de linguagens reflete a composição dos repositórios públicos, não horas de trabalho ou nível de domínio.</sub>
+
+[Ver atividade e contribuições no GitHub](https://github.com/rafael-mindahead?tab=overview)
+
 ## Como trabalho
 
-`Criar → Executar → Testar → Refinar`
+<div align="center">
+
+![Criar](https://img.shields.io/badge/01-Criar-2563EB?style=for-the-badge) ![Executar](https://img.shields.io/badge/02-Executar-0891B2?style=for-the-badge) ![Testar](https://img.shields.io/badge/03-Testar-059669?style=for-the-badge) ![Refinar](https://img.shields.io/badge/04-Refinar-7C3AED?style=for-the-badge)
+
+</div>
 
 Procuro desenvolver de forma incremental, validar o comportamento com testes e documentar as decisões técnicas. Valorizo soluções simples quando suficientes, mensuração em vez de suposições e clareza sobre as limitações de cada projeto.
 
@@ -85,3 +178,5 @@ Procuro desenvolver de forma incremental, validar o comportamento com testes e d
 [Portfólio de projetos](https://rafael-alves-projetos.rafaodevclub.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/rafael-alves-software-architecture)
 
 </div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:06B6D4&height=100&section=footer"/>
